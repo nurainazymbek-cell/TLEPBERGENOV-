@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ИП ТЛЕПБЕРГЕНОВ | Натуральный Мед и Варенье</title>
+    <meta name="description" content="Натуральный мед и дикое варенье высокого качества.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Playfair+Display:wght@700;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="light-mode">
+    <button id="theme-toggle" title="Сменить тему">🌙 / ☀️</button>
+
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">ИП ТЛЕПБЕРГЕНОВ</a>
+            <ul>
+                <li><a href="#products">Продукция</a></li>
+                <li><a href="#pricing">Купить</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero container">
+            <div class="hero-content">
+                <h1>Натуральный мед и дикое варенье</h1>
+                <p>Энергия природы в каждом стике. Здоровье, которое всегда с собой — в дорогу, в офис или на прогулку.
+                </p>
+                <div class="hero-btns">
+                    <a href="#products" class="btn-primary btn">Выбрать вкус</a>
+                </div>
+            </div>
+            <div class="hero-visual"></div>
+        </section>
+
+        <section id="products" class="container">
+            <h2 class="section-title">Наша продукция</h2>
+            <div class="product-grid">
+                <!-- Honey -->
+                <div class="product-card interactive-card">
+                    <span class="card-icon">🍯</span>
+                    <div class="product-img" style="background-image: url('honey.png')"></div>
+                    <h3>Натуральный Мед</h3>
+                    <p>Золотой классический вкус. Сбор из разнотравья Казахстана.</p>
+                    <div class="product-tag">10 гр • Биоактивно</div>
+                </div>
+                <!-- Mountain Honey -->
+                <div class="product-card interactive-card">
+                    <span class="card-icon">🏘️</span>
+                    <div class="product-img" style="background-image: url('mountain.png')"></div>
+                    <h3>Горный Мед</h3>
+                    <p>Редкий сорт из высокогорий. Глубокий аромат и польза дикой природы.</p>
+                    <div class="product-tag">10 гр • Элитный сорт</div>
+                </div>
+                <!-- Raspberry Jam -->
+                <div class="product-card interactive-card">
+                    <span class="card-icon">🍓</span>
+                    <div class="product-img" style="background-image: url('jam.png')"></div>
+                    <h3>Малиновое Варенье</h3>
+                    <p>Классика против простуды. Натуральная лесная малина в удобном стике.</p>
+                    <div class="product-tag">13 гр • Витамины</div>
+                </div>
+                <!-- Strawberry Jam -->
+                <div class="product-card interactive-card">
+                    <span class="card-icon">🍓</span>
+                    <div class="product-img" style="background-image: url('jam.png')"></div>
+                    <h3>Клубничное Варенье</h3>
+                    <p>Летнее солнце в каждой порции. Сочные ягоды садовой клубники.</p>
+                    <div class="product-tag">13 гр • Сладкая энергия</div>
+                </div>
+                <!-- Currant Jam -->
+                <div class="product-card interactive-card">
+                    <span class="card-icon">🫐</span>
+                    <div class="product-img" style="background-image: url('jam.png')"></div>
+                    <h3>Смородиновое Варенье</h3>
+                    <p>Рекордсмен по витамину С. Насыщенный вкус черной смородины.</p>
+                    <div class="product-tag">13 гр • Иммунитет</div>
+                </div>
+                <!-- Walnuts -->
+                <div class="product-card interactive-card">
+                    <span class="card-icon">🥜</span>
+                    <div class="product-img" style="background-image: url('walnuts.png')"></div>
+                    <h3>Мед с Орехами</h3>
+                    <p>Отборные грецкие орехи в меду. Лучший перекус для мозга и тела.</p>
+                    <div class="product-tag">250г • Суперфуд</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" class="pricing-section">
+            <div class="container">
+                <h2 class="section-title">Оформить покупку</h2>
+                <div class="pricing-tabs">
+                    <button class="tab-btn active" data-tab="honey">Мед</button>
+                    <button class="tab-btn" data-tab="jam">Варенье</button>
+                    <button class="tab-btn" data-tab="mix">Микс 4 в 1</button>
+                </div>
+
+                <div class="pricing-grid active" id="honey">
+                    <div class="pricing-card">
+                        <div class="card-header">Medium Pack (50 шт)</div>
+                        <div class="price">2500 ₸</div>
+                        <p>Оптимально для семьи.</p>
+                        <a href="#" class="btn-primary btn btn-order" data-product="Мед 50шт">Заказать</a>
+                    </div>
+                    <div class="pricing-card recommended">
+                        <div class="card-header">Business Kit (100 шт)</div>
+                        <div class="price">5000 ₸</div>
+                        <p>Самый популярный выбор.</p>
+                        <a href="#" class="btn-primary btn btn-order" data-product="Мед 100шт">Заказать</a>
+                    </div>
+                    <div class="pricing-card">
+                        <div class="card-header">Bulk Supply (200 шт)</div>
+                        <div class="price">9000 ₸</div>
+                        <p>Максимальная выгода.</p>
+                        <a href="#" class="btn-primary btn btn-order" data-product="Мед 200шт">Заказать</a>
+                    </div>
+                </div>
+
+                <div class="pricing-grid" id="jam" style="display: none;">
+                    <div class="pricing-card recommended">
+                        <div class="card-header">Berry Kit (100 шт)</div>
+                        <div class="price">5500 ₸</div>
+                        <a href="#" class="btn-primary btn btn-order" data-product="Варенье 100шт">Заказать</a>
+                    </div>
+                    <div class="pricing-card">
+                        <div class="card-header">Berry Bulk (200 шт)</div>
+                        <div class="price">10000 ₸</div>
+                        <a href="#" class="btn-primary btn btn-order" data-product="Варенье 200шт">Заказать</a>
+                    </div>
+                </div>
+
+                <div class="pricing-grid" id="mix" style="display: none;">
+                    <div class="pricing-card recommended">
+                        <div class="card-header">Ultimate Mix (100 шт)</div>
+                        <div class="price">6000 ₸</div>
+                        <p>Мед + Малина + Клубника + Смородина</p>
+                        <a href="#" class="btn-primary btn btn-order" data-product="Микс 100шт">Заказать</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacts" class="container">
+            <h2 class="section-title">Контакты</h2>
+            <div class="contacts-grid">
+                <div class="contact-city">
+                    <h3>Астана</h3>
+                    <p>ул. Коктал 45</p>
+                    <a href="https://wa.me/77015315872" class="whatsapp-btn">Связаться (WA)</a>
+                </div>
+                <div class="contact-city">
+                    <h3>Алматы</h3>
+                    <a href="https://wa.me/77027820369" class="whatsapp-btn">Связаться (WA)</a>
+                </div>
+                <div class="contact-city">
+                    <h3>Кокшетау</h3>
+                    <a href="https://wa.me/77789689210" class="whatsapp-btn">Связаться (WA)</a>
+                </div>
+                <div class="contact-city">
+                    <h3>Шымкент</h3>
+                    <a href="https://wa.me/77719745332" class="whatsapp-btn">Связаться (WA)</a>
+                </div>
+            </div>
+            <p style="text-align: center; margin-top: 50px; color: var(--secondary-color); font-weight: 700;">* Доставка
+                по всему Казахстану осуществляется в кратчайшие сроки.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 ИП ТЛЕПБЕРГЕНОВ. Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
